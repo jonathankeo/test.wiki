@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-[[ new ]]
+[[ cliquez ici ]]
